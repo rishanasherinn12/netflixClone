@@ -1,0 +1,147 @@
+body{
+    background-color:  #000;
+    color: #fff;
+    background: linear-gradient(to bottom, rgba(0,0,0,0.2) 0%, rgba(0,0,0,0.9) 100%), url('https://wallpapers.com/images/hd/netflix-background-gs7hjuwvv2g0e9fj.jpg');
+    margin:0; height:110vh; 
+             
+}
+.back{
+    background-color:  #000;
+}
+.logo{
+    height: 70px;
+    width: 150px;
+}
+.navbar{
+    background-color:transparent;
+}
+.eng{
+    background: transparent;
+    
+    cursor: pointer;
+    width: 120px;
+}
+.email{
+    background: transparent;
+    color: #fff;
+    padding: 15px;
+    padding-right: 150px;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.433);
+}
+.btn2{
+    padding: 12px 30px 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.fixed-img{
+    height: 270px;    
+    object-fit: cover; 
+}
+.card{
+     border:none;
+
+}
+.heading{
+    margin-top: 60px;
+}
+.freq button{
+    background-color: #2D2D2D;
+
+    color: #fff;
+    
+}
+.freq button:hover{
+ background-color: #393737;
+}
+
+.accordion-button{
+    font-size: 24px;
+    padding: 30px;
+}
+.accordion-button:focus {
+  box-shadow: none;
+}
+.accordion-button:not(.collapsed) {
+  color: #fff;                
+  background-color: #2d2d2d;  
+  box-shadow: none;           
+}
+.accordion-body{
+    font-size: 24px;
+    padding: 30px;
+}
+.accordion-collapse{
+    background-color:#2D2D2D;
+    color: #fff;
+}
+
+.accordion-button::after {
+  background-image: none !important;
+  content: "+" !important;   /* Show plus sign */
+  font-size: 4rem;          /* Bigger size */
+  font-weight: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-left: auto;
+  color: white;               /* Netflix white */
+  transform: none !important; /* Stop Bootstrap rotation */
+}
+/* When accordion is open, change + to × */
+.accordion-button:not(.collapsed)::after {
+  content: "×" !important;
+  color: white;
+}
+
+.card-ht{
+    height: 280px;
+    background: linear-gradient(135deg, #333652 0%, #282238 50%, #1f1322 100%); 
+    color: #ffffff;
+    border-radius: 12px;    
+}
+.card-ht2{
+    height: 280px;
+    background: linear-gradient(135deg, #282d58 0%, #1f1322 100%); 
+    color: white;
+    border-radius: 16px;    
+}
+.card-title{
+    font-size: 23px;
+    margin-top: 10px;
+    
+}
+.card-text{
+    color: rgba(245, 245, 245, 0.619);
+    font-weight: 600; 
+    font-size: 16px;
+}
+
+
+.icon img{
+    width: 60px;
+  height: auto;
+  
+}
+.icon{
+    position: absolute;
+    bottom: 20px;   
+    right: 20px;    /* push away from right */
+}
+
+.card-title{
+    margin-bottom: 10px;
+}
+.email2{
+    background: transparent;
+    color: #fff;
+    padding: 15px;
+    padding-right: 150px;
+    border-radius: 5px;
+    border-color: rgba(255, 255, 255, 0.433);
+    width:570px;
+}
+.anchor{
+    color: #ffffffaa;
+}
